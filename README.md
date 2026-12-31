@@ -4,7 +4,7 @@
 
 # Mahamir Agency
 
-**Open-source tools for Persian and English speakers — offline-first utilities, local publishing workflows and a Persian → English WordPress translation plugin. Built to work locally and respect your privacy.**
+**Open-source tools for Persian and English speakers — offline-first utilities, local publishing workflows, and WordPress plugins for Persian → English translation and login. Built to work locally and respect your privacy.**
 
 [![Website](https://img.shields.io/badge/Website-mahamir.com-071A2B)](https://mahamir.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahamir-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/company/mahamir)
@@ -27,6 +27,7 @@ We are a small studio in Yazd, Iran. We build desktop utilities, voice input, pu
 | --- | --- | --- | --- |
 | **[MahaKey](https://github.com/mahamir-agency/MahaKey)** | Offline voice typing in Persian & English — Android keyboard + floating Windows dictation widget, powered by TinyASR | [Download preview 1](https://github.com/mahamir-agency/MahaKey/releases/tag/preview-1) (APK + EXE) | [![License](https://img.shields.io/github/license/mahamir-agency/MahaKey)](https://github.com/mahamir-agency/MahaKey/blob/main/LICENSE) |
 | **[Mahamir Translate](https://github.com/mahamir-agency/MahamirTranslate)** | Automatic Persian → English translation for WordPress posts, pages and Elementor layouts — segment reuse, glossary, review workflow, SEO and `/en/` routing. Uses Google Gemini or a local Ollama model | [Download v1.2.0](https://github.com/mahamir-agency/MahamirTranslate/releases/latest) (WordPress plugin ZIP) · [Docs](https://github.com/mahamir-agency/MahamirTranslate#readme) | [![Checks](https://img.shields.io/github/actions/workflow/status/mahamir-agency/MahamirTranslate/checks.yml?label=checks)](https://github.com/mahamir-agency/MahamirTranslate/actions) [![License](https://img.shields.io/github/license/mahamir-agency/MahamirTranslate)](https://github.com/mahamir-agency/MahamirTranslate/blob/main/LICENSE) |
+| **[MahaLogin](https://github.com/mahamir-agency/MahaLogin)** | Persian login and sign-up for WordPress — email verification, Google sign-in and Kavenegar SMS codes, with a right-to-left account page | [Download v1.3.0](https://github.com/mahamir-agency/MahaLogin/releases/latest) (WordPress plugin ZIP) · [Docs](https://github.com/mahamir-agency/MahaLogin#readme) | [![Checks](https://img.shields.io/github/actions/workflow/status/mahamir-agency/MahaLogin/checks.yml?label=checks)](https://github.com/mahamir-agency/MahaLogin/actions) [![License](https://img.shields.io/github/license/mahamir-agency/MahaLogin)](https://github.com/mahamir-agency/MahaLogin/blob/main/LICENSE) |
 | **[Mahamir Power](https://github.com/mahamir-agency/MahamirPower)** | Offline Windows battery reminders with configurable thresholds and tray controls | [Build the tray app](https://github.com/mahamir-agency/MahamirPower#build-and-run) | [![Checks](https://img.shields.io/github/actions/workflow/status/mahamir-agency/MahamirPower/checks.yml?label=checks)](https://github.com/mahamir-agency/MahamirPower/actions) [![License](https://img.shields.io/github/license/mahamir-agency/MahamirPower)](https://github.com/mahamir-agency/MahamirPower/blob/main/LICENSE) |
 | **[Mahamir Publisher Core](https://github.com/mahamir-agency/MahamirPublisherCore)** | Local SQLite job queue for publishing workflows — retries, scheduling, revision tracking | [Run the demo](https://github.com/mahamir-agency/MahamirPublisherCore#develop) with simulated jobs | [![Checks](https://img.shields.io/github/actions/workflow/status/mahamir-agency/MahamirPublisherCore/checks.yml?label=checks)](https://github.com/mahamir-agency/MahamirPublisherCore/actions) [![License](https://img.shields.io/github/license/mahamir-agency/MahamirPublisherCore)](https://github.com/mahamir-agency/MahamirPublisherCore/blob/main/LICENSE) |
 
@@ -36,6 +37,13 @@ We are a small studio in Yazd, Iran. We build desktop utilities, voice input, pu
 - **Honest status.** Previews are labeled as previews. What is not tested on a real device or site is stated in each repository, not hidden.
 - **Bilingual by default.** English and Persian guides, RTL support, and issue trackers where you can write in either language.
 - **Reviewable releases.** Releases include SHA-256 checksums or source tags and a plain-language changelog. CI runs on every push.
+
+### Licenses, fonts and release signatures
+
+- **Code license per repository.** WordPress plugins are GPL-2.0-or-later. This profile and the tools are Apache-2.0 unless their LICENSE says otherwise.
+- **Fonts are not redistributed.** IranYekan is a commercial font and is not included in any repository. Our sites load it from their own server; the plugins use the site font with Vazirmatn/Tahoma fallback.
+- **Brand assets.** The Mahamir name and logo are not covered by the code license; forks should replace them. The trademark registration is in progress, so we do not use the ® symbol.
+- **Release signatures.** Every release asset ships with a SHA-256 checksum (`SHA256SUMS.txt`) built from the tagged commit. Signed distributions use a detached signature whose public key fingerprint is listed in the [full assets policy](https://github.com/mahamir-agency/.github/blob/main/ASSETS.md).
 
 Beyond open source, we build WordPress and WooCommerce sites, mobile apps and AI-assisted workflows for clients — see [mahamir.com](https://mahamir.com) and our [agency overview](https://github.com/mahamir-agency/mahamiragency-oss).
 
@@ -49,7 +57,7 @@ Found a bug or have an idea? Open an issue in the relevant repository — Englis
 
 <div dir="rtl" lang="fa">
 
-ما یک استودیوی کوچک در یزد هستیم. ابزارهای دسکتاپ، ورودی صوتی، ابزارهای انتشار و افزونه‌های وردپرس می‌سازیم و بخش‌های کاربردی را به‌صورت متن‌باز منتشر می‌کنیم. هر پروژه روشن می‌گوید چه چیزی روی دستگاه خودتان اجرا می‌شود، چه چیزی اختیاری است و چه چیزی هنوز پیش‌نمایش است.
+ما یک استودیوی کوچک در یزد هستیم. ابزارهای دسکتاپ، ورودی صوتی، ابزارهای انتشار و افزونه‌های وردپرس (ترجمه و ورود کاربر) می‌سازیم و بخش‌های کاربردی را به‌صورت متن‌باز منتشر می‌کنیم. هر پروژه روشن می‌گوید چه چیزی روی دستگاه خودتان اجرا می‌شود، چه چیزی اختیاری است و چه چیزی هنوز پیش‌نمایش است.
 
 ### پروژه‌های متن‌باز
 
@@ -57,6 +65,7 @@ Found a bug or have an idea? Open an issue in the relevant repository — Englis
 | --- | --- | --- |
 | **[مهاکی (MahaKey)](https://github.com/mahamir-agency/MahaKey)** | تایپ صوتی آفلاین فارسی و انگلیسی — کیبورد اندروید + ویجت شناور دیکته در ویندوز، با موتور TinyASR | [دانلود پیش‌نمایش ۱](https://github.com/mahamir-agency/MahaKey/releases/tag/preview-1) (APK + EXE) · [راهنمای فارسی](https://github.com/mahamir-agency/MahaKey/blob/main/README.fa.md) |
 | **[مهامیر ترجمه (Mahamir Translate)](https://github.com/mahamir-agency/MahamirTranslate)** | ترجمهٔ خودکار فارسی ← انگلیسی نوشته‌ها، برگه‌ها و صفحات المنتور وردپرس — بازاستفاده بخش‌به‌بخش، واژه‌نامه، بازبینی، سئو و مسیر `/en/`. با گوگل جمینای یا مدل محلی Ollama | [دانلود نسخهٔ ۱٫۲٫۰](https://github.com/mahamir-agency/MahamirTranslate/releases/latest) (افزونه وردپرس) · [راهنمای فارسی](https://github.com/mahamir-agency/MahamirTranslate/blob/main/README.fa.md) |
+| **[مهالاگین (MahaLogin)](https://github.com/mahamir-agency/MahaLogin)** | ورود و ثبت‌نام فارسی برای وردپرس — تأیید ایمیل، ورود با گوگل و کد پیامکی کاوه‌نگار، با برگهٔ حساب راست‌چین | [دانلود نسخهٔ ۱٫۳٫۰](https://github.com/mahamir-agency/MahaLogin/releases/latest) (افزونه وردپرس) · [راهنمای فارسی](https://github.com/mahamir-agency/MahaLogin/blob/main/README.fa.md) |
 | **[هستهٔ انتشار مهامیر](https://github.com/mahamir-agency/MahamirPublisherCore)** | صف کار محلی SQLite برای جریان‌های انتشار — تلاش مجدد، زمان‌بندی، پیگیری نسخه | [اجرای دمو](https://github.com/mahamir-agency/MahamirPublisherCore/blob/main/README.fa.md) با کارهای شبیه‌سازی‌شده |
 | **[مهامیر پاور](https://github.com/mahamir-agency/MahamirPower)** | هشدار باتری ویندوز به‌صورت آفلاین با آستانه‌های قابل تنظیم و کنترل از tray | [ساخت اپ](https://github.com/mahamir-agency/MahamirPower/blob/main/README.fa.md) |
 
@@ -67,7 +76,14 @@ Found a bug or have an idea? Open an issue in the relevant repository — Englis
 - **دوزبانه از پایه.** راهنمای فارسی و انگلیسی، پشتیبانی RTL و امکان گزارش ایراد به هر دو زبان.
 - **انتشارهای قابل بازبینی.** هر انتشار چک‌سام SHA-256 یا تگ سورس و تاریخچهٔ تغییرات به زبان ساده دارد. CI روی هر push اجرا می‌شود.
 
-برای گزارش ایراد یا پیشنهاد، در بخش Issues همان پروژه بنویسید — فارسی یا انگلیسی. گزارش‌های آزمون روی دستگاه واقعی برای مهاکی و گزارش سازگاری وردپرس برای مهامیر ترجمه الان از همه ارزشمندترند.
+### مجوزها، فونت‌ها و امضای انتشارها
+
+- **مجوز کد هر مخزن.** افزونه‌های وردپرس GPL-2.0-or-later هستند. این پروفایل و ابزارها Apache-2.0 هستند مگر این‌که فایل LICENSE خودشان چیز دیگری بگوید.
+- **فونت‌ها توزیع نمی‌شوند.** ایران‌یکان فونت تجاری است و در هیچ مخزنی نیست. سایت‌های ما آن را از سرور خودشان بارگذاری می‌کنند و افزونه‌ها از فونت سایت با جایگزین Vazirmatn/Tahoma استفاده می‌کنند.
+- **دارایی‌های برند.** نام و لوگوی مهامیر مشمول مجوز کد نیست؛ کپی‌های تغییر‌یافته باید آن‌ها را عوض کنند. ثبت علامت تجاری در جریان است، برای همین از ® استفاده نمی‌کنیم.
+- **امضای انتشارها.** هر فایل انتشار چک‌سام SHA-256 (`SHA256SUMS.txt`) دارد و از کامیت تگ‌شده ساخته می‌شود. برای انتشار امضادار، امضای جداگانه با کلید عمومی ثبت‌شده در [سیاست کامل دارایی‌ها](https://github.com/mahamir-agency/.github/blob/main/ASSETS.md) استفاده می‌شود.
+
+برای گزارش ایراد یا پیشنهاد، در بخش Issues همان پروژه بنویسید — فارسی یا انگلیسی. گزارش‌های آزمون روی دستگاه واقعی برای مهاکی و گزارش سازگاری وردپرس برای مهامیر ترجمه و مهالاگین الان از همه ارزشمندترند.
 
 </div>
 
